@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #0b0b0c;
+  --muted: #9aa3ad;
+  --accent: #ff5a00;
+}
+
+html,body,#__next {
+  height: 100%;
+}
+
+body{
+  background: var(--bg);
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+}
+
+html[dir='rtl'] body{
+  text-align: right;
+}
+
+html[dir='rtl'] input:not([dir='ltr']),
+html[dir='rtl'] textarea,
+html[dir='rtl'] select{
+  text-align: right;
+}
+
+html[dir='rtl'] .locale-select {
+  direction: rtl;
+}
+
+/* Heading / paragraph font rules (Clash Display for headings, Inter for body text) */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Clash Display', sans-serif;
+}
+
+p, span, li, a {
+  font-family: 'Inter', sans-serif;
+}
+
+h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.bg-charcoal { background-color: #0b0b0c; }
+.bg-charcoal-2 { background-color: #121215; }
+
+.text-accent { color: var(--accent); }
+.border-accent { border-color: rgba(255,106,0,0.95); }
+
+.shadow-soft-metal {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* small utilities */
+.antialiased { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+/* Brand button utilities */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  padding: 0.6rem 1.25rem;
+  font-weight: 600;
+  transition: all 300ms ease-out;
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: #000;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+.btn-accent:hover {
+  background: color-mix(in srgb, var(--accent) 85%, black 15%);
+  transform: translateY(-2px);
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #e6e6e6;
+}
+
+/* subtle focus-visible for accessibility */
+.focus-ring:focus-visible {
+  outline: 2px solid rgba(255,106,0,0.18);
+
+}
+
+/* Responsive rhythm helpers */
+.section-pad { padding-top: 3.25rem; padding-bottom: 3.25rem; }
+@media (min-width: 768px) { .section-pad { padding-top: 4.5rem; padding-bottom: 4.5rem; } }

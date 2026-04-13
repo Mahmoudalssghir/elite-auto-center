@@ -1,0 +1,98 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="150" y1="60" x2="1450" y2="1030" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1015"/>
+      <stop offset="0.5" stop-color="#0A0C11"/>
+      <stop offset="1" stop-color="#050608"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="800" y1="720" x2="800" y2="1020" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141A21"/>
+      <stop offset="1" stop-color="#060708"/>
+    </linearGradient>
+    <linearGradient id="carBody" x1="420" y1="560" x2="1230" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#131A20"/>
+      <stop offset="0.45" stop-color="#303A43"/>
+      <stop offset="0.75" stop-color="#151A20"/>
+      <stop offset="1" stop-color="#090B0D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="745" y1="475" x2="1030" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9BD4FF" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#1B232B" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="470" y1="720" x2="1205" y2="735" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1CC2FF"/>
+      <stop offset="0.6" stop-color="#7CE3FF"/>
+      <stop offset="1" stop-color="#F48C4B"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1250 290) rotate(157.908) scale(361.693 246.432)">
+      <stop stop-color="#19C3FF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#19C3FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orangeGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(335 380) rotate(13.4957) scale(315.945 237.985)">
+      <stop stop-color="#FF7A45" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FF7A45" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurLarge" x="-200" y="-200" width="2000" height="1500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <filter id="blurSoft" x="-120" y="-120" width="1840" height="1340" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="shadow" x="250" y="365" width="1130" height="510" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="40" stdDeviation="35" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1100" fill="url(#bg)"/>
+  <rect y="740" width="1600" height="360" fill="url(#floor)"/>
+
+  <g opacity="0.6">
+    <rect x="165" y="110" width="290" height="12" rx="6" fill="#E8F5FF"/>
+    <rect x="520" y="110" width="240" height="12" rx="6" fill="#E8F5FF"/>
+    <rect x="1130" y="110" width="250" height="12" rx="6" fill="#E8F5FF"/>
+  </g>
+
+  <g filter="url(#blurLarge)">
+    <ellipse cx="1260" cy="295" rx="260" ry="180" fill="url(#blueGlow)"/>
+    <ellipse cx="320" cy="385" rx="215" ry="155" fill="url(#orangeGlow)"/>
+  </g>
+
+  <g opacity="0.22">
+    <path d="M70 240H1530" stroke="#89A8BC" stroke-width="2"/>
+    <path d="M70 365H1530" stroke="#89A8BC" stroke-width="2"/>
+    <path d="M70 490H1530" stroke="#89A8BC" stroke-width="2"/>
+    <path d="M70 615H1530" stroke="#89A8BC" stroke-width="2"/>
+    <path d="M235 170V780" stroke="#6E8798" stroke-width="2"/>
+    <path d="M805 170V780" stroke="#6E8798" stroke-width="2"/>
+    <path d="M1365 170V780" stroke="#6E8798" stroke-width="2"/>
+  </g>
+
+  <g filter="url(#blurSoft)" opacity="0.5">
+    <path d="M305 780C525 690 1165 690 1375 785" stroke="#65D6FF" stroke-width="10" stroke-linecap="round"/>
+    <path d="M360 810C590 760 1045 760 1285 815" stroke="#FF884D" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <ellipse cx="820" cy="812" rx="420" ry="52" fill="#020303"/>
+    <path d="M385 710C422 634 500 564 618 526C722 492 872 479 1024 500C1112 512 1184 552 1233 622L1312 681C1336 699 1350 726 1350 755V760H1262C1247 705 1199 664 1140 664C1081 664 1033 705 1017 760H655C640 705 592 664 533 664C474 664 426 705 411 760H317V737C317 726 320 716 327 707L385 710Z" fill="url(#carBody)"/>
+    <path d="M572 534C641 500 793 485 975 505C1040 513 1102 534 1154 590L1050 597C961 569 769 562 646 585L540 611C525 617 510 606 512 589C515 567 532 551 572 534Z" fill="#11161B"/>
+    <path d="M655 558C739 535 874 533 1004 553C1039 558 1074 570 1106 592L1016 598C928 585 790 583 672 597L613 602L655 558Z" fill="url(#glass)" opacity="0.95"/>
+    <path d="M467 703H642" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M1024 708H1225" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M462 711H584" stroke="#FFE0C6" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    <path d="M1085 711H1210" stroke="#D5F7FF" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+    <path d="M502 672C587 655 692 646 792 647C930 648 1078 666 1185 697" stroke="#96A9B8" stroke-width="3" stroke-linecap="round" opacity="0.32"/>
+    <circle cx="533" cy="763" r="74" fill="#090B0D"/>
+    <circle cx="1140" cy="763" r="74" fill="#090B0D"/>
+    <circle cx="533" cy="763" r="42" fill="#232A31"/>
+    <circle cx="1140" cy="763" r="42" fill="#232A31"/>
+    <circle cx="533" cy="763" r="18" fill="#6F7C86"/>
+    <circle cx="1140" cy="763" r="18" fill="#6F7C86"/>
+  </g>
+
+  <g opacity="0.7">
+    <path d="M1210 215L1360 760" stroke="#55CFFF" stroke-width="4"/>
+    <path d="M1235 215L1385 760" stroke="#55CFFF" stroke-width="2"/>
+    <path d="M315 250L180 760" stroke="#FF8B52" stroke-width="3"/>
+  </g>
+</svg>
